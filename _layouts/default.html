@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>{% if page.url != '/' %}{{ page.title }} | {% endif %}{{ site.title }}</title>
+  <meta name="description" content="{{ page.description | default: site.description | escape }}">
+  <meta name="author" content="{{ site.title }}">
+  <meta name="color-scheme" content="light dark">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="{{ site.title }}{% if page.url != '/' %} | {{ page.title }}{% endif %}">
+  <meta property="og:url" content="{{ page.url | absolute_url }}">
+  <meta property="og:description" content="{{ page.description | default: site.description | escape }}">
+  <meta property="og:image" content="{{ '/assets/img/munich-workshop.jpg' | absolute_url }}">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/assets/fonts/source-sans-3.woff2" as="font" type="font/woff2" crossorigin>
+  <script>
+    try { const theme = localStorage.getItem('appearance'); if (theme) document.documentElement.dataset.theme = theme; } catch {}
+    document.documentElement.classList.add('js');
+  </script>
+  <link rel="stylesheet" href="/assets/css/site.css">
+  <script src="/assets/js/site.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top">
+    <div class="width bar">
+      {% unless page.url == '/' %}<a class="mark" href="/"><strong>Meghan</strong> I. Esson</a>{% endunless %}
+      <nav aria-label="Primary">
+        {% for item in site.navigation %}<a href="{{ item.href }}"{% if page.url == item.href %} aria-current="page"{% endif %}>{{ item.label }}</a>{% endfor %}
+      </nav>
+      <div class="controls interactive">
+        <button id="search" aria-label="Search this site" title="Search (Ctrl or ⌘ K)" aria-keyshortcuts="Control+k Meta+k" aria-haspopup="dialog">{% include icon.html name="search" %}</button>
+        <button id="theme" aria-label="Switch color theme" title="Switch color theme"><span class="to-dark">{% include icon.html name="moon" %}</span><span class="to-light">{% include icon.html name="sun" %}</span></button>
+      </div>
+    </div>
+  </header>
+  <main id="main" class="width {{ page.section }}" tabindex="-1">
+    {{ content }}
+  </main>
+  <footer class="width">
+    <span>© {{ site.time | date: '%Y' }} {{ site.title }}</span>
+    <a href="mailto:{{ site.email }}">{{ site.email }}</a>
+  </footer>
+  <dialog id="finder" aria-labelledby="search-label">
+    <form method="dialog">
+      <label for="query" id="search-label">Search this site</label>
+      <button aria-label="Close search">{% include icon.html name="close" %}</button>
+    </form>
+    <input id="query" type="search" placeholder="Search papers, courses, and pages" autocomplete="off" autofocus>
+    <p id="count" role="status" class="muted"></p>
+    <ul id="matches">
+      {% for item in site.navigation %}<li><a href="{{ item.href }}">{% if item.label == 'cv' %}Curriculum vitae{% elsif item.label == 'about' %}About Meghan I. Esson{% else %}{{ item.label | capitalize }}{% endif %}</a></li>{% endfor %}
+      {% for paper in site.data.papers %}<li data-terms="{{ paper.authors | escape }} {{ paper.topics | join: ' ' }} {{ paper.journal | escape }} {{ paper.year }} {{ paper.summary | escape }}"><a href="/research/#{{ paper.id }}">{{ paper.title | escape }}<small>{{ paper.group }}</small></a></li>{% endfor %}
+      {% for school in site.data.teaching %}{% for course in school.courses %}<li data-terms="{{ course.code }} {{ school.name }}"><a href="/teaching/#{{ course.id }}">{{ course.name }}<small>{{ school.name }}</small></a></li>{% endfor %}{% endfor %}
+    </ul>
+  </dialog>
+</body>
+</html>

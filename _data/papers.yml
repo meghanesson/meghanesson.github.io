@@ -1,0 +1,100 @@
+- id: unraveling
+  group: Publications
+  title: 'Moral Hazard Induced Unraveling: Theory and Evidence from the Affordable Care Act'
+  authors: Cameron M. Ellis, Meghan I. Esson, and Eli Liebman
+  bibauthors: Ellis, Cameron M. and Esson, Meghan I. and Liebman, Eli
+  journal: Journal of Risk and Insurance
+  year: 2026
+  note: Advance online publication
+  doi: 10.1111/jori.70075
+  topics: [Health insurance, Public policy]
+  summary: When subsidies lower out-of-pocket costs for some enrollees, they can also raise premiums for everyone in the same insurance market. We use variation in the share of subsidized enrollees on the ACA exchanges to show how this affects people paying the full premium. We estimate that the resulting premium increases reduced enrollment among the unsubsidized by 6.2 percentage points.
+- id: exchanges
+  group: Publications
+  title: 'Moral Hazard on the ACA Exchanges: Evidence from a Cost-Sharing Subsidy Discontinuity'
+  authors: Cameron M. Ellis, Meghan I. Esson, and Eli Liebman
+  bibauthors: Ellis, Cameron M. and Esson, Meghan I. and Liebman, Eli
+  journal: Journal of Risk and Insurance
+  year: 2026
+  volume: 93
+  issue: 3
+  pages: 575–602
+  doi: 10.1111/jori.70052
+  topics: [Health insurance, Public policy]
+  summary: Cost-sharing subsidies on the ACA exchanges become less generous when income crosses 150% of the federal poverty level. Comparing people on either side of this threshold, we find that those eligible for the more generous subsidy spend about $1,860 more per year on health care.
+- id: capital
+  group: Publications
+  title: 'Capital Issuances and Premium Growth in the Property–Liability Insurance Industry: Evidence from the Financial Crisis and COVID-19 Recession'
+  authors: Thomas R. Berry-Stölzle and Meghan I. Esson
+  bibauthors: Berry-Stölzle, Thomas R. and Esson, Meghan I.
+  journal: The Geneva Papers on Risk and Insurance – Issues and Practice
+  year: 2024
+  volume: 49
+  issue: 1
+  pages: 1–25
+  doi: 10.1057/s41288-022-00283-5
+  topics: [Insurance markets]
+  summary: How do property and liability insurers maintain their capital during recessions? We examine the financial crisis and the COVID-19 recession. Insurers issued capital both to replace losses and to finance growth, much as they did outside recessions. Lower dividend payments also helped them preserve capital.
+- id: crowd-out
+  group: Publications
+  title: Crowd-Out and Emergency Department Utilization
+  authors: Cameron M. Ellis and Meghan I. Esson
+  bibauthors: Ellis, Cameron M. and Esson, Meghan I.
+  journal: Journal of Health Economics
+  year: 2021
+  volume: 80
+  pages: '102542'
+  doi: 10.1016/j.jhealeco.2021.102542
+  topics: [Health insurance, Emergency care, Public policy]
+  summary: Medicaid expansion changes access to care differently for people who were uninsured and those who switch from private coverage. We find that the increase in emergency department visits comes from people who switched from private insurance to Medicaid and experienced reduced access to primary care.
+- id: ambulance
+  group: Working papers
+  title: 'Incentive Misalignment in Ambulance Reimbursement: An Analysis of Medicare Payment Systems'
+  authors: Meghan I. Esson
+  note: Revise and resubmit at Management Science
+  pdf: 'https://www.dropbox.com/scl/fi/qo2sw3j8j5mp65u0o6id6/Incentive_Misalignment_Ambulance_Reimbursement_February_2025.pdf?rlkey=v3j8egw8r28jzgp8oo5wxboll&dl=1'
+  topics: [Emergency care, Public policy]
+  summary: I use the change in Medicare eligibility at age 65 to study how payment rules affect ambulance crews’ decisions. At that cutoff, crews transport more patients and report more diagnoses that qualify for reimbursement but are difficult to verify.
+- id: private-equity
+  group: Working papers
+  title: 'Price Regulation and Cream-Skimming: How Private Equity Competes with Government-Backed Firms'
+  authors: Cameron M. Ellis and Meghan I. Esson
+  note: Finalist for the Northern Finance Association’s Best Corporate Finance Paper award
+  ssrn: '4792828'
+  topics: [Emergency care, Public policy]
+  summary: We study what happens when private equity firms buy ambulance companies in markets where regulators set prices. After a buyout, operating profits rise and paramedic staffing falls. Public providers take on more costly calls, especially in places where the two types of providers serve the same area.
+- id: nonprofit
+  group: Working papers
+  title: 'The Source of Nonprofit Risk Aversion: Theory and Evidence from Hospitals'
+  authors: Cameron M. Ellis, Meghan I. Esson, and Jingshu Luo
+  pdf: 'https://www.dropbox.com/scl/fi/bj4vn9r6z15vwhdkax5br/WP_The_Source_of_Nonprofit_Risk_Aversion_Theory_and_Evidence_from_Hospitals.pdf?rlkey=npf5goebn7vhvu8vfybywcefy&dl=1'
+  ssrn: '5335888'
+  topics: [Hospital finance]
+  summary: Why might a nonprofit hospital avoid risky investments even when its managers are willing to take risks? Our model links investment decisions to donors’ preferences. When states limit medical liability, hospitals receive more donations, and nonprofit hospitals increase risky investments faster than for-profit hospitals do.
+- id: charity-care
+  group: Working papers
+  title: Does Charity Care Reduce Insurance Coverage?
+  authors: Meghan I. Esson and Johannes G. Jaspersen
+  topics: [Health insurance, Public policy]
+  summary: We use differences in when states adopted charity care laws to examine whether access to free or discounted hospital care changes insurance decisions. Private coverage falls most among people likely to qualify for charity care and those with better access to hospitals.
+- id: hospital-financials
+  group: Research in progress
+  title: Crowd-Out and Hospital Financials
+  authors: With Lawrence Powell
+  topics: [Hospital finance, Health insurance]
+- id: simulation
+  group: Research in progress
+  title: 'Mobile Simulation Training for EMS: Evaluating the Impact on Outcomes'
+  authors: With Jacinda Bunch, Cormac O’Sullivan, Brian Rechkemmer, and Tom Rietz
+  note: Supported by a Tippie Research Excellence Grant
+  topics: [Emergency care]
+- id: cost-shifting
+  group: Research in progress
+  title: Cost-Shifting and Competition
+  authors: With Cameron M. Ellis and Ziyang Jia
+  topics: [Hospital finance, Health insurance]
+- id: integration
+  group: Research in progress
+  title: 'Vertical Integration in Healthcare: Private Equity in Hospitals, Debt Collection, and Consumer Credit'
+  authors: With Cameron M. Ellis, Adam Solomon, and Laura Waring
+  topics: [Hospital finance]

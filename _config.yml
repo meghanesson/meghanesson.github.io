@@ -1,0 +1,21 @@
+title: Meghan I. Esson
+url: https://meghanesson.github.io
+baseurl: ""
+description: Meghan I. Esson is an Assistant Professor of Finance and Aegon Transamerica RMI Fellow at the University of Iowa. Her research focuses on health care finance, insurance, and public policy.
+email: meghan-esson@uiowa.edu
+faculty: https://tippie.uiowa.edu/people/meghan-esson
+scholar: https://scholar.google.com/citations?user=aQFfLE4AAAAJ&hl=en
+ssrn: https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=2634365
+orcid: https://orcid.org/0000-0002-0037-8447
+github_profile: https://github.com/meghanesson
+cv_pdf: /assets/pdf/Meghan_Esson_CV.pdf
+cv_date: December 17, 2026
+workshop: https://www.som.lmu.de/inriver/en/latest-news-and-events/events-overview/event/cearmric-behavioral-insurance-workshop-2024-6af99521.html
+navigation:
+  - {label: about, href: /}
+  - {label: research, href: /research/}
+  - {label: teaching, href: /teaching/}
+  - {label: cv, href: /cv/}
+plugins:
+  - jekyll-sitemap
+exclude: [Gemfile, Gemfile.lock, README.md, vendor]

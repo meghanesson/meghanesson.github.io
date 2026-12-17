@@ -1,0 +1,58 @@
+---
+layout: default
+title: Curriculum vitae
+section: cv
+description: Download Meghan I. Esson’s curriculum vitae or read her academic appointments, education, research, teaching, and professional service.
+---
+<h1>curriculum vitae</h1>
+<div class="cv-links">
+  <a href="{{ site.cv_pdf }}" download>{% include icon.html name="download" %} Download CV (PDF)</a>
+  <a href="{{ site.cv_pdf }}">Open PDF</a>
+  <span>Updated {{ site.cv_date }}</span>
+</div>
+<section>
+  <h2>Academic positions</h2>
+  <div>
+    <h3><a href="{{ site.faculty }}">University of Iowa</a></h3>
+    <p>Aegon Transamerica RMI Fellow<br>Assistant Professor of Finance, 2023–present<br>Visiting Assistant Professor of Finance, 2022–2023</p>
+    <h3>Bentley University</h3>
+    <p>Assistant Professor of Economics, 2019–2022</p>
+  </div>
+</section>
+<section>
+  <h2>Education</h2>
+  <div>
+    <p><strong>Ph.D. in Economics</strong>, University of Georgia, 2019<br>
+    <em>The Economics of Emergency Medical Services</em></p>
+    <p><strong>B.S. in Economics</strong>, American University, 2014<br>Summa cum laude, minor in German</p>
+  </div>
+</section>
+<section>
+  <h2>Research</h2>
+  <div>
+    {% assign groups = site.data.papers | group_by: 'group' %}
+    {% for group in groups %}<p><a href="/research/#group-{{ forloop.index }}">{{ group.name }} {% include icon.html name="arrow" %}</a></p>{% endfor %}
+  </div>
+</section>
+<section>
+  <h2>Selected honors</h2>
+  <div>
+    <p>Tippie Research Excellence Grant, 2025</p>
+    <p><a href="https://www.aria.org/strickler-award">Les B. Strickler Innovation in Instruction Award</a>, American Risk and Insurance Association, 2024</p>
+    <p>Racial Equity Course Development Grant, Bentley University, 2021</p>
+  </div>
+</section>
+<section>
+  <h2>Service</h2>
+  <div>
+    <p>Editorial Board, <em>Journal of Healthcare Finance</em>, 2025–present</p>
+    <p>Co-organizer, Finance Department Seminar Series, University of Iowa, 2023–present</p>
+  </div>
+</section>
+<section>
+  <h2>Teaching</h2>
+  <div>
+    <p>Principles of Risk Management and Insurance<br>Life and Health Insurance</p>
+    <p><a href="/teaching/">All courses and syllabi {% include icon.html name="arrow" %}</a></p>
+  </div>
+</section>

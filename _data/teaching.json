@@ -1,0 +1,151 @@
+[
+  {
+    "name": "University of Iowa",
+    "courses": [
+      {
+        "code": "FIN 3400",
+        "id": "fin3400",
+        "name": "Principles of Risk Management and Insurance",
+        "description": "How do people and firms decide which risks to insure and which to bear themselves? Students apply risk management principles to auto and homeowners insurance, employee benefits, retirement plans, and social insurance.",
+        "syllabi": [
+          {
+            "term": "Spring 2023",
+            "url": "https://www.dropbox.com/scl/fi/0pmrcu3d19sines7y6sea/FIN3400_Syllabus_Spring23.pdf?rlkey=kqqumzaypkbmwvd3vv7qb2g37&dl=1",
+            "format": "PDF"
+          },
+          {
+            "term": "Fall 2023",
+            "url": "https://www.dropbox.com/scl/fi/68xwucb3ox58ad92tdcuc/FIN3400_Syllabus_Fall23.pdf?rlkey=afx55f10av0v4960lb9ws1502&dl=1",
+            "format": "PDF"
+          }
+        ]
+      },
+      {
+        "code": "FIN 4430",
+        "id": "fin4430",
+        "name": "Life and Health Insurance",
+        "description": "Students compare public programs and private insurance for illness, long-term care, and death. We examine how insurers price coverage and how families make choices under uncertainty.",
+        "syllabi": [
+          {
+            "term": "Fall 2023",
+            "url": "https://www.dropbox.com/scl/fi/bld5ox2kkqrzn12e9nh1u/FIN4430_Syllabus_Fall23.pdf?rlkey=g2wmj0t8t62jb6w4uqfnvkp4i&dl=1",
+            "format": "PDF"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Bentley University",
+    "courses": [
+      {
+        "code": "EC 111",
+        "id": "ec111",
+        "name": "Principles of Microeconomics",
+        "description": "",
+        "syllabi": [
+          {
+            "term": "Fall 2019",
+            "url": "https://www.dropbox.com/s/giy0ydy5qhwculs/EC111_Syllabus_Fall_2019.pdf?dl=1",
+            "format": "PDF"
+          },
+          {
+            "term": "Spring 2020",
+            "url": "https://www.dropbox.com/s/e3ugwbq28yfz8xw/EC111_Syllabus_Spring_2020.pdf?dl=1",
+            "format": "PDF"
+          }
+        ]
+      },
+      {
+        "code": "EC 111H",
+        "id": "ec111h",
+        "name": "Principles of Microeconomics (Honors)",
+        "description": "",
+        "syllabi": [
+          {
+            "term": "Spring 2021",
+            "url": "https://www.dropbox.com/s/h4625n8eaogqzv6/EC111H_Syllabus_Spring_2021_SN1.docx?dl=1",
+            "format": "DOCX"
+          },
+          {
+            "term": "Fall 2021",
+            "url": "https://www.dropbox.com/s/ca6rqoauehu9jpf/EC111H_Syllabus_Fall_2021.docx?dl=1",
+            "format": "DOCX"
+          },
+          {
+            "term": "Spring 2022",
+            "url": "https://www.dropbox.com/s/ak5lmlcnn0vfwvb/EC111H_Syllabus_Spring_2022.docx?dl=1",
+            "format": "DOCX"
+          }
+        ]
+      },
+      {
+        "code": "EC 224",
+        "id": "ec224",
+        "name": "Intermediate Price Theory",
+        "description": "",
+        "syllabi": [
+          {
+            "term": "Spring 2020",
+            "url": "https://www.dropbox.com/s/is0syl7xeopbzjp/EC224_Syllabus_Spring_2020.pdf?dl=1",
+            "format": "PDF"
+          },
+          {
+            "term": "Fall 2020",
+            "url": "https://www.dropbox.com/s/3xoxe7893ter4lv/EC224_Syllabus_Fall_2020.pdf?dl=1",
+            "format": "PDF"
+          }
+        ]
+      },
+      {
+        "code": "EC 317",
+        "id": "ec317",
+        "name": "The Economics of Race and Gender",
+        "description": "",
+        "syllabi": [
+          {
+            "term": "Spring 2022",
+            "url": "https://www.dropbox.com/s/40x0l12uas2if6l/EC317_The_Economics_Of_Race_And_Gender_Spring_2022.docx?dl=1",
+            "format": "DOCX"
+          }
+        ]
+      },
+      {
+        "code": "GR 522 HC",
+        "id": "gr522hc",
+        "name": "Microeconomic Foundations of Healthcare (MBA)",
+        "description": "",
+        "syllabi": [
+          {
+            "term": "Spring 2022",
+            "url": "https://www.dropbox.com/s/91low7pyay4c9y6/GR_522HC_Spring_2022_Syllabus.docx?dl=1",
+            "format": "DOCX"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "University of Georgia",
+    "courses": [
+      {
+        "code": "ECON 2106",
+        "id": "econ2106",
+        "name": "Introduction to Microeconomics",
+        "description": "",
+        "syllabi": [
+          {
+            "term": "Spring 2017",
+            "url": "https://www.dropbox.com/s/mw0yoivixhnta73/ECON2106_Syllabus_Spring2017_Updated.pdf?dl=1",
+            "format": "PDF"
+          },
+          {
+            "term": "Summer 2017",
+            "url": "https://www.dropbox.com/s/dczun6ssxxfarca/ECON2106_Syllabus_Summer2017.pdf?dl=1",
+            "format": "PDF"
+          }
+        ]
+      }
+    ]
+  }
+]

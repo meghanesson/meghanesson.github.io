@@ -1,0 +1,22 @@
+---
+layout: default
+title: Teaching
+section: teaching
+description: Courses, syllabi, and teaching portfolio of Meghan I. Esson at the University of Iowa, Bentley University, and the University of Georgia.
+---
+<h1>teaching</h1>
+<p>I teach risk management and insurance at the University of Iowa. In 2024, the American Risk and Insurance Association recognized my teaching with the <a href="https://www.aria.org/strickler-award">Les B. Strickler Innovation in Instruction Award</a>.</p>
+<p><a class="portfolio" href="https://www.dropbox.com/s/esntuyhvobgl3yr/Meghan_Esson_Teaching_Portfolio.pdf?dl=1">{% include icon.html name="download" %} Teaching portfolio (PDF)</a></p>
+{% for school in site.data.teaching %}
+<section>
+  <h2>{{ school.name }}</h2>
+  {% for course in school.courses %}
+  <article id="{{ course.id }}" class="course">
+    <h3><span>{{ course.code }}</span>{{ course.name }}</h3>
+    {% unless course.description == '' %}<p>{{ course.description }}</p>{% endunless %}
+    <div class="links"><span>{% if course.syllabi.size == 1 %}Syllabus{% else %}Syllabi{% endif %}</span>
+    {% for syllabus in course.syllabi %}<a href="{{ syllabus.url | escape }}" aria-label="{{ course.name }} syllabus, {{ syllabus.term }} ({{ syllabus.format }})">{{ syllabus.term }} <small>{{ syllabus.format }}</small></a>{% endfor %}</div>
+  </article>
+  {% endfor %}
+</section>
+{% endfor %}

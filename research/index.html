@@ -1,0 +1,55 @@
+---
+layout: default
+title: Research
+section: research
+description: Research and publications by Meghan I. Esson on health insurance, hospital finance, emergency medical services, and public policy.
+---
+<div class="research-intro">
+  <div>
+    <h1>research</h1>
+    <p>My research examines how payment rules and insurance coverage affect the care patients receive and the financial decisions hospitals and insurers make.</p>
+    <p class="links"><a href="{{ site.scholar | escape }}">Google Scholar</a><a href="{{ site.ssrn }}">SSRN</a><a href="{{ site.orcid }}">ORCID</a></p>
+  </div>
+  <figure>
+    <img src="/assets/img/munich-workshop.jpg" alt="Meghan Esson presenting research on hospital investment in Munich" width="1200" height="800">
+    <figcaption><a href="{{ site.workshop }}">CEAR/MRIC Behavioral Insurance Workshop</a><br>Munich, December 2024</figcaption>
+  </figure>
+</div>
+<div class="filters interactive" role="group" aria-label="Filter papers by topic">
+  <button type="button" aria-pressed="true" data-topic="">All papers</button>
+  {% assign topics = site.data.papers | map: 'topics' | join: '|' | split: '|' | uniq %}
+  {% for topic in topics %}<button type="button" aria-pressed="false" data-topic="{{ topic }}">{{ topic }}</button>{% endfor %}
+</div>
+<span class="sr-only" role="status" id="filter-result"></span>
+{% assign groups = site.data.papers | group_by: 'group' %}
+{% for group in groups %}
+<section class="group" aria-labelledby="group-{{ forloop.index }}">
+<h2 id="group-{{ forloop.index }}">{{ group.name }}</h2>
+{% for paper in group.items %}
+<article class="paper" id="{{ paper.id }}" data-topics="{{ paper.topics | join: '|' }}">
+  <h3>{{ paper.title | escape }}</h3>
+  <p class="authors">{{ paper.authors | escape | replace: 'Meghan I. Esson', '<strong>Meghan I. Esson</strong>' }}</p>
+  {% if paper.journal %}<p class="citation"><em>{{ paper.journal | escape }}</em>{% if paper.volume %} {{ paper.volume }}{% if paper.issue %}({{ paper.issue }}){% endif %}, {{ paper.pages }}{% endif %} ({{ paper.year }}){% if paper.note %} · {{ paper.note }}{% endif %}</p>
+  {% elsif paper.note %}<p class="citation">{{ paper.note }}</p>{% endif %}
+  {% if paper.summary %}
+  <div class="paper-links">
+    <details><summary>Summary</summary><p>{{ paper.summary | escape }}</p></details>
+    {% if paper.doi %}<a href="https://doi.org/{{ paper.doi }}">DOI</a>{% endif %}
+    {% if paper.pdf %}<a href="{{ paper.pdf | escape }}">PDF</a>{% endif %}
+    {% if paper.ssrn %}<a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id={{ paper.ssrn }}">SSRN</a>{% endif %}
+    {% if paper.bibauthors %}<details><summary>BibTeX</summary><div class="bib"><pre>@article{ {{- paper.id }}{{ paper.year }},
+  author = { {{- paper.bibauthors | escape -}} },
+  title = { {% raw %}{{% endraw %}{{ paper.title | escape }}{% raw %}}{% endraw %} },
+  journal = { {{- paper.journal | escape -}} },
+  year = { {{- paper.year -}} },{% if paper.volume %}
+  volume = { {{- paper.volume -}} },{% endif %}{% if paper.issue %}
+  number = { {{- paper.issue -}} },{% endif %}{% if paper.pages %}
+  pages = { {{- paper.pages | replace: '–', '--' -}} },{% endif %}
+  doi = { {{- paper.doi -}} }
+}</pre><button type="button" class="copy interactive">Copy BibTeX</button></div></details>{% endif %}
+  </div>
+  {% endif %}
+</article>
+{% endfor %}
+</section>
+{% endfor %}

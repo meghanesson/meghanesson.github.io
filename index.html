@@ -1,0 +1,39 @@
+---
+layout: default
+title: About
+section: home
+---
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org","@type":"Person","name":"{{ site.title }}",
+  "jobTitle":"Assistant Professor of Finance","url":"{{ site.url }}/",
+  "image":"{{ site.url }}/assets/img/meghan-esson.jpg",
+  "worksFor":{"@type":"CollegeOrUniversity","name":"University of Iowa"},
+  "sameAs": {{ site.orcid | split: ' ' | push: site.scholar | push: site.ssrn | push: site.faculty | push: site.github_profile | jsonify }}
+}
+</script>
+<div class="intro">
+  <div class="bio">
+    <h1><strong>Meghan</strong> I. Esson</h1>
+    <p class="position">I’m an <strong>Assistant Professor of Finance</strong> and <strong>Aegon Transamerica RMI Fellow</strong> at the <a href="{{ site.faculty }}">Tippie College of Business</a>, University of Iowa.</p>
+    <p>I study how insurance and payment rules shape the decisions patients, hospitals, and insurers make.</p>
+    <p>One example comes from emergency medical services. Medicare generally pays for an ambulance call only when the crew transports the patient. In my <a href="/research/#ambulance">work on ambulance reimbursement</a>, I study how that rule affects who goes to the hospital and how crews document each call.</p>
+  </div>
+  <aside class="portrait">
+    <img src="/assets/img/meghan-esson.jpg" alt="Meghan I. Esson" width="1280" height="1819" fetchpriority="high">
+    <a href="mailto:{{ site.email }}">{% include icon.html name="mail" %} {{ site.email }}</a>
+    <a href="/cv/">{% include icon.html name="file" %} Curriculum vitae</a>
+  </aside>
+</div>
+<div class="more">
+  <p>My <a href="/research/">other research</a> examines how private equity ownership affects ambulance staffing, why nonprofit hospitals take financial risks, and how insurance subsidies affect spending and enrollment.</p>
+  <p>At Iowa, I <a href="/teaching/">teach</a> courses in risk management and insurance. I earned my Ph.D. in economics at the University of Georgia and my B.S. in economics at American University.</p>
+</div>
+<nav class="profiles" aria-label="Academic profiles and contact">
+  <a href="{{ site.cv_pdf }}">{% include icon.html name="file" %}CV (PDF)</a>
+  <a href="mailto:{{ site.email }}">{% include icon.html name="mail" %}Email</a>
+  <a href="{{ site.scholar | escape }}">{% include icon.html name="scholar" %}Google Scholar</a>
+  <a href="{{ site.ssrn }}">{% include icon.html name="ssrn" %}SSRN</a>
+  <a href="{{ site.orcid }}">{% include icon.html name="orcid" %}ORCID</a>
+  <a href="{{ site.github_profile }}">{% include icon.html name="github" %}GitHub</a>
+</nav>
